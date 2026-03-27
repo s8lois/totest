@@ -1,4 +1,4 @@
-# 1️⃣ Image NGINX officielle (légère et stable)
+ilove devops# 1️⃣ Image NGINX officielle (légère et stable)
 FROM nginx:alpine
 
 # 2️⃣ Supprimer la config par défaut
